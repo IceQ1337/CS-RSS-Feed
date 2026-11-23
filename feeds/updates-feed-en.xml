@@ -13,7 +13,15 @@
       <link>https://raw.githubusercontent.com/IceQ1337/CS-RSS-Feed/master/feeds/updates-feed-en.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 01:02:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 23:02:37 +0000</lastBuildDate>
+    <item>
+      <title>Counter-Strike 2 Update</title>
+      <link>https://www.counter-strike.net/news/updates?l=english</link>
+      <description><![CDATA[<p>[ MAPS ]</p><p>Cobblestone</p><ul><li><p>Fixed a spot in princess tower where the bomb could be thrown out of reach</p></li><li><p>Fixed some bad wall bang locations</p></li><li><p>Fixes for smoother player movement throughout the level</p></li><li><p>Fixed some bad boosts and walkable ledges</p></li><li><p>Fixed a location at B where grenades could fall through the world</p></li><li><p>Fixed various gaps in the world</p></li></ul><p>[ MISC ]</p><ul><li><p>Fixed third-person silent reload animations to play at correct speed</p></li><li><p>Various stability improvements</p></li></ul>]]></description>
+      <author>support@steampowered.com (Valve Corporation)</author>
+      <guid isPermaLink="false">694278269818635488</guid>
+      <pubDate>Mon, 23 Nov 2026 23:02:07 +0000</pubDate>
+    </item>
     <item>
       <title>Counter-Strike 2 Update</title>
       <link>https://www.counter-strike.net/news/updates?l=english</link>
@@ -605,14 +613,6 @@
       <author>support@steampowered.com (Valve Corporation)</author>
       <guid isPermaLink="false">498333631688737198</guid>
       <pubDate>Fri, 26 Sep 2025 00:24:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Counter-Strike 2 Update</title>
-      <link>https://www.counter-strike.net/news/updates?l=english</link>
-      <description><![CDATA[[ MAP SCRIPTING ]<br /><ul><li>Updated tsconfig.json in the script_zoo, setting the target to &quot;es2022&quot; for more accurate type analysis.</li><li>Changed point_script entity to no longer remove itself on a failed script load during spawn. Instead it will remain in an inactive state and listen for script changes if the game is running in tools mode.</li><li>Fixed point_script entity to no longer potentially crash after an unsuccessful reload from an invalid script while running the game in tools mode.</li><li>Changed point_script entity to hold onto the memory value returned by an Instance.OnBeforeReload callback until the next successful reload instead of forgetting it if the reload is unsuccessful.</li><li>Changed methods expecting arguments of string type to now error instead of calling toString for arguments of the wrong type.</li><li>Changed Instance.Msg and Instance.DebugScreenText to accept any type for the text value.</li><li>Fixed a bug where RunScriptInput would crash the game when triggered with a null caller or activator.</li><li>Removed Instance.OnGameEvent in favor of per-event registration methods. This gives us tools for stronger API stability and creates a consistent API for events that are not gameevents.</li><li>Added Instance.DebugLine</li><li>Added Instance.DebugBox</li><li>Added Instance.OnPlayerConnect</li><li>Added Instance.OnPlayerActivate</li><li>Added Instance.OnPlayerDisconnect</li><li>Added Instance.OnRoundStart</li><li>Added Instance.OnRoundEnd</li><li>Added Instance.OnBombPlant</li><li>Added Instance.OnBombDefuse</li><li>Added Instance.OnPlayerKill</li><li>Added Instance.OnPlayerChat</li><li>Added Instance.OnGunFire</li><li>Added Instance.OnGrenadeThrow</li><li>Added an overload to Instance.EntFireAtName that allows setting caller and activator</li><li>Added an overload to Instance.EntFireAtTarget that allows setting caller and activator</li><li>Added normal vector to the result of Instance.GetTraceHit</li><li>Added Entity.GetGroundEntity</li><li>Added CSWeaponBase.GetOwner</li><li>Added CSPlayerController.GetName</li><li>Added CSObserverPawn.GetOriginalPlayerController</li><li>Added CSPlayerPawn.GetOriginalPlayerController</li><li>Added CSPlayerPawn.IsCrouching</li><li>Added CSPlayerPawn.IsCrouched</li><li>Added CSPlayerPawn.IsNoclipping</li><li>See maps/editor/zoo/scripts/point_script.d.ts for comprehensive details on the API</li><li>Added &quot;train_zoo.vmap&quot; with all de_train assets and examples for mapmakers.</li></ul>]]></description>
-      <author>support@steampowered.com (Valve Corporation)</author>
-      <guid isPermaLink="false">498333631688737092</guid>
-      <pubDate>Thu, 25 Sep 2025 00:17:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
