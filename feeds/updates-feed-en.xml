@@ -13,7 +13,15 @@
       <link>https://raw.githubusercontent.com/IceQ1337/CS-RSS-Feed/master/feeds/updates-feed-en.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 23:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:21:23 +0000</lastBuildDate>
+    <item>
+      <title>Counter-Strike 2 Update</title>
+      <link>https://www.counter-strike.net/news/updates?l=english</link>
+      <description><![CDATA[<p>[ SINGAPORE 2026 MAJOR ]</p><ul><li><p>Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA!</p></li><li><p>All stickers in the Major Shop are now on sale.</p></li></ul><p>[ MAPS ]</p><p>Cache</p><ul><li><p>Fixed a pixel gap on ammo crates in Bombsite A</p></li></ul><p>Mirage:</p><ul><li><p>Fixed a pixel gap and bullet penetration in Bombsite A</p></li></ul><p>Inferno</p><ul><li><p>Adjusted map visibility to prevent disappearing geometry</p></li><li><p>Added grenade clips underneath manhole cover</p></li></ul><p>[ MISC ]</p><ul><li><p>Added the next collection of service medals that will become available starting January 1, 2027.</p></li><li><p>Stability improvements.</p></li></ul>]]></description>
+      <author>support@steampowered.com (Valve Corporation)</author>
+      <guid isPermaLink="false">697658505892463122</guid>
+      <pubDate>Wed, 16 Dec 2026 23:09:53 +0000</pubDate>
+    </item>
     <item>
       <title>Counter-Strike 2 Update</title>
       <link>https://www.counter-strike.net/news/updates?l=english</link>
@@ -589,30 +597,6 @@
       <author>support@steampowered.com (Valve Corporation)</author>
       <guid isPermaLink="false">498333631688738354</guid>
       <pubDate>Fri, 03 Oct 2025 23:18:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Counter-Strike 2 Update</title>
-      <link>https://www.counter-strike.net/news/updates?l=english</link>
-      <description><![CDATA[<p>[ MAPS ]</p><ul><li><p>Updated Palacio, Rooftop, and Golden to the latest Community Workshop versions.</p></li></ul><p></p><p>[ MISC ]</p><ul><li><p>Adjusted AUG and SG 553 scope dot sizes.</p></li><li><p>Added game options for dot scale and sniper rifle scope thickness.</p></li><li><p>Added letterbox for camera path transitions.</p></li><li><p>Fixed a regression in certain bullet penetration scenarios.</p></li><li><p>Stability improvements.</p></li></ul><p></p><p>[ MAP SCRIPTING ]</p><ul><li><p>Fixed a bug where old callbacks could be invoked after a script reload.</p></li><li><p>Fixed a bug where new callbacks could be invoked multiple times after a script reload.</p></li><li><p>Fixed missing Instance.IsFreezePeriod.</p></li><li><p>Fixed Instance.OnGunReload and Instance.OnGunFire not working for XM1014, Nova, and Sawed-Off.</p></li></ul>]]></description>
-      <author>support@steampowered.com (Valve Corporation)</author>
-      <guid isPermaLink="false">498333631688738238</guid>
-      <pubDate>Thu, 02 Oct 2025 23:35:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Counter-Strike 2 Update</title>
-      <link>https://www.counter-strike.net/news/updates?l=english</link>
-      <description><![CDATA[<p>[ ARMORY ]</p><ul><li><p>Added Missing Link Community Charms collection featuring 23 new charms created by Counter-Strike Workshop community artists.</p></li><li><p>Added Dr. Boom Charms collection featuring 22 new charms.</p></li><li><p>Added 2025 Community Stickers collection featuring 29 new stickers created by Counter-Strike Workshop community artists.</p></li><li><p>Added Sugarface 2 Stickers collection featuring 9 new stickers with the Sugarface theme.</p></li><li><p>Removed Gallery Case, Graphic Collection, and Character Craft stickers from The Armory.</p></li></ul><p>[ GAMEPLAY ]</p><ul><li><p>Death count in scoreboard will now increment when players die to C4 bomb detonation.</p></li><li><p>Limited Zeus-x27 kill streak bonus in deathmatch.</p></li><li><p>Fixed incorrect pixel offset for greater than one pixel width sniper scope.</p></li><li><p>Added inaccuracy representation in sniper scopes.</p></li><li><p>Keychains will now slightly jolt when a player makes an audible footstep sound.</p></li></ul><p>[ SPECTATING ]</p><ul><li><p>Added support on select maps for new spectator camera transitions that follow the shortest path through the level to the next spectator target player.</p></li><li><p>In-game loadout of spectated player will auto-close at the end of the match.</p></li><li><p>In-game loadout of spectated player will now show wear and pattern of gloves.</p></li></ul><p>[ MAPS ]</p><ul><li><p>Removed community maps Jura, Grail, Dogtown, and Brewery from all game modes.</p></li><li><p>Added community maps Palacio and Golden to Competitive, Casual, and Deathmatch modes.</p></li><li><p>Added community maps Rooftop and Transit to Wingman mode.</p></li><li><p>Ancient / Shoots</p><ul></ul></li><li><p>Various player clipping fixes.</p></li></ul><p>[ MISC ]</p><ul><li><p>Minor adjustments to MAC-10 and R8 Revolver skinning.</p></li><li><p>Fixed a crash for missing bullet impact effects.</p></li><li><p>Added deformers (lattice deformer and simple bend deformer) to Workshop Tools - Hammer.</p></li><li><p>Re-enabled example content in train_zoo using lattice and bend deformers.</p></li></ul><p>[ MAP SCRIPTING ]</p><ul><li><p>Updated general error handling for methods. An exception will be thrown when the method is invoked with an incorrect &#39;this&#39; value. An error will be logged and a default value that matches the declared return type will be returned when the method is invoked with unsupported arguments.</p></li><li><p>Improved performance of handling Vector, QAngle, and Color values as arguments and return values.</p></li><li><p>When interpreting a Color argument, rgba values will be clamped to a maximum of 255.</p></li><li><p>Added an overload for each of the following methods that accepts a single object holding all parameters. Deprecated the previous overload.</p><ul></ul></li><li><p>Instance.DebugScreenText</p></li><li><p>Instance.DebugLine</p></li><li><p>Instance.DebugBox</p></li><li><p>Instance.DebugSphere</p></li><li><p>Instance.EntFireAtName</p></li><li><p>Instance.EntFireAtTarget</p></li><li><p>Entity.Teleport</p></li><li><p>Changed all callbacks to accept a single object holding all parameters.</p></li><li><p>Added Instance.OnScriptReload</p></li><li><p>Deprecated Instance.OnReload and Instance.OnBeforeReload</p></li><li><p>Added Instance.TraceLine</p></li><li><p>Added Instance.TraceSphere</p></li><li><p>Added Instance.TraceBox</p></li><li><p>Added Instance.TraceBullet</p></li><li><p>Deprecated Instance.GetTraceHit</p></li><li><p>Added Instance.OnPlayerReset</p></li><li><p>Added Instance.OnBeforePlayerDamage</p></li><li><p>Added Instance.OnPlayerDamage</p></li><li><p>Added Instance.OnPlayerJump</p></li><li><p>Added Instance.OnPlayerLand</p></li><li><p>Added Instance.OnGunReload</p></li><li><p>Added Instance.OnBulletImpact</p></li><li><p>Added Instance.OnPlayerPing</p></li><li><p>Added Instance.OnGrenadeBounce</p></li><li><p>Added Instance.OnKnifeAttack</p></li><li><p>Added Instance.IsFreezePeriod</p></li><li><p>Added Entity.GetOwner</p></li><li><p>Added Entity.SetOwner</p></li><li><p>Added Entity.GetParent</p></li><li><p>Added Entity.SetParent</p></li><li><p>Added Entity.IsAlive</p></li><li><p>Added Entity.IsWorld</p></li><li><p>Added Entity.TakeDamage</p></li><li><p>Added CSPlayerPawn.DropWeapon</p></li><li><p>Added CSWeaponData.GetDamage</p></li><li><p>Added CSWeaponData.GetRange</p></li><li><p>Added CSWeaponData.GetRangeModifier</p></li><li><p>Added CSWeaponData.GetPenetration</p></li></ul>]]></description>
-      <author>support@steampowered.com (Valve Corporation)</author>
-      <guid isPermaLink="false">498333631688738077</guid>
-      <pubDate>Wed, 01 Oct 2025 23:43:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Counter-Strike 2 Update</title>
-      <link>https://www.counter-strike.net/news/updates?l=english</link>
-      <description><![CDATA[[ MISC ]<br /><ul><li>Updated collision around Mirage top of ladder hole.</li><li>Updated R8 Revolver geometry and animation scale.</li><li>sv_subtick_movement_view_angles will now only send subtick view angles to the server with other subtick events instead of sending them for every frame they change.</li><li>Enabled Vulkan defragmentation to help alleviate texture streaming overhead.</li></ul>]]></description>
-      <author>support@steampowered.com (Valve Corporation)</author>
-      <guid isPermaLink="false">498333631688737198</guid>
-      <pubDate>Fri, 26 Sep 2025 00:24:42 +0000</pubDate>
     </item>
   </channel>
 </rss>

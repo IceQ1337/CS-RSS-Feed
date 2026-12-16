@@ -13,7 +13,15 @@
       <link>https://raw.githubusercontent.com/IceQ1337/CS-RSS-Feed/master/feeds/news-feed-en.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 18 Nov 2026 05:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:21:23 +0000</lastBuildDate>
+    <item>
+      <title>FURIA, Champions of Singapore</title>
+      <link>https://www.counter-strike.net/newsentry/687524885344290673</link>
+      <description><![CDATA[<img src="{STEAM_CLAN_LOC_IMAGE}/3381077/12a435309a64d041ae1f50c80b5485f6553342fc.jpg"/><br />For the second consecutive Major, FURIA reached the Major Grand Finals in strong form, finishing undefeated in Stage III. And this time, facing Natus Vincere, they would finish the job and capture the organization&#39;s first Major Championship.<br /><br />FURIA would take the first two maps in the best of five series, winning 13:5 and 13:7 on Dust II and Ancient. Natus Vincere battled back on Inferno, winning 13:8, but FURIA were too much on Cache, winning 13:4 to take the series 3-1.<br /><br />Celebrate FURIA’s Major victory with Champions stickers, now available in-game. And with the Major coming to a close, all PGL Singapore Major stickers are on sale, with Holo and Gold stickers 75% off:<br /><br /><img src="https://clan.fastly.steamstatic.com/images/3381077/b064ac759ca8a98a9bd8a2a8fd59e8997ae6839f.png"/><br /><h2>2027 Service Medals</h2><br />2027 Service Medals are on the way! <br /><br />Beginning January 1, 2027, the newest Service Medal will be available in-game for players who reach Global General (Rank 40) and reset their Profile Rank:<br /><br /><img src="https://clan.fastly.steamstatic.com/images/3381077/7ce64990142ffd345340bb414da5de0561ec4b52.png"/><br /><h2>Season Five Ends and New Armory Collections</h2><br />Season Five of Premier ends on January 11th, which means you still have time rack up those Premier wins. Accounts must have 25 wins and be in good standing at season&#39;s end to earn the Premier Season Five Coin.<br /><br />And that&#39;s not all! Armory Collections have been marked as last chance in-game and will be replaced in January.<br /><br />See you in 2027!]]></description>
+      <author>support@steampowered.com (Valve Corporation)</author>
+      <guid isPermaLink="false">687524885344290673</guid>
+      <pubDate>Wed, 16 Dec 2026 23:09:34 +0000</pubDate>
+    </item>
     <item>
       <title>The Cobbled Road to Singapore</title>
       <link>https://www.counter-strike.net/newsentry/687522235410285288</link>
@@ -204,29 +212,6 @@
       <author>support@steampowered.com (Valve Corporation)</author>
       <guid isPermaLink="false">516350567072661952</guid>
       <pubDate>Wed, 22 Oct 2025 23:20:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Community Maps, Charms, and More</title>
-      <link>https://www.counter-strike.net/newsentry/498333631688738072</link>
-      <description><![CDATA[<p>Let&#39;s get right into it. Today&#39;s update features new Wingman and Competitive community maps, along with brand new charms (including community designs), stickers, and more.</p><p></p><h3>Community Maps</h3><p>
-            <video controls poster="https://clan.akamai.steamstatic.com/images/3381077/61b420dee3aff1796ba385d7405396b5047deb15.png">
-                <source src="{STEAM_CLAN_IMAGE}/3381077/c5ab133e75f3b6b2c822652b91d16dfffad9bdd1.mp4" type="video/mp4">
-<source src="{STEAM_CLAN_IMAGE}/3381077/1328ecdd3aff19f14078872e0b8eea7e24e615f8.webm" type="video/webm">
-            </video>
-            From the mines of Golden to the moving train in Transit, we&#39;ve got four new Community maps for you to check out. Golden and Palacio have been added to Competitive, Casual, and Deathmatch modes, and Rooftop and Transit have been added to Wingman.</p><p></p><h3>New Armory Content</h3><p>
-            <video controls poster="https://clan.akamai.steamstatic.com/images/3381077/1b2f71d055a5b73ec263d88ebf1cd5c7108aa1da.png">
-                <source src="{STEAM_CLAN_IMAGE}/3381077/0316226665da792bf99752da24c6869c5bb26496.mp4" type="video/mp4">
-<source src="{STEAM_CLAN_IMAGE}/3381077/76714b20b536928194ade6f5237890cf2a25239d.webm" type="video/webm">
-            </video>
-            It&#39;s a lil&#39; HE grenade&#8230; for your gun. It doesn&#39;t explode, but it sure is <em>charming</em>. Introducing the all new Dr. Boom Charms, now available in the Armory.</p><p></p><p>
-            <video controls poster="https://clan.akamai.steamstatic.com/images/3381077/7490b11599e34e5b309e1680892689cde14a69eb.png">
-                <source src="{STEAM_CLAN_IMAGE}/3381077/c2e64c689b7e6aa8ea134de7c06b6e0cea790a4d.mp4" type="video/mp4">
-<source src="{STEAM_CLAN_IMAGE}/3381077/9b6ecf851f93202f7c7e3a1a6c1e80fd29e71239.webm" type="video/webm">
-            </video>
-            A few months ago we added charms to the workshop, and you responded. For some insight into the creative and occasionally twisted minds of the CS2 community, check out the Missing Link Community Charms in the Armory.</p><p></p><p><img src="{STEAM_CLAN_IMAGE}/3381077/9a588a3121139f437497d4a279e279f29f10998f.png"/></p><p>Speaking of community designs, the Armory now features two brand new sticker collections, including the return of Sugarface!</p>]]></description>
-      <author>support@steampowered.com (Valve Corporation)</author>
-      <guid isPermaLink="false">498333631688738072</guid>
-      <pubDate>Wed, 21 Jan 2026 21:16:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
